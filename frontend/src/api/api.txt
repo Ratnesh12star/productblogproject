@@ -1,0 +1,48 @@
+GET    /products
+POST   /products
+PUT    /products/:id
+DELETE /products/:id
+
+GET    /blogs
+POST   /blogs
+PUT    /blogs/:id
+DELETE /blogs/:id
+
+Blog schema
+{
+  title,
+  description,
+  image,
+  author
+}
+
+products schema
+{
+  title,
+  description,
+  image,
+  price,
+  category
+}
+
+
+products data
+{
+  "_id": "1",
+  "title": "iPhone 16 Pro",
+  "description": "Latest Apple flagship smartphone",
+  "price": 129999,
+  "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+}
+
+blogs data
+{
+  "_id": "...",
+  "title": "React Tips",
+  "description": "Learn React",
+  "image": "image-url",
+  "author": "Admin",
+  "status": "Published",
+  "createdAt": "2026-05-30T06:45:12.123Z",
+  "updatedAt": "2026-05-30T06:45:12.123Z"
+}
